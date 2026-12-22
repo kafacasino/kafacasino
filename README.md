@@ -1,16 +1,25 @@
-## Hi there 👋
+## kafacasino 👋
 
-<!--
-**kafacasino/kafacasino** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+  <h2>kafacasino giriş</h2>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  <a href="https://www.kisa.link/kqMwR" target="_blank">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKAd7qCuUMLwqcamEdd-7PjbboxtEhZ5-Kq6zoqOvdSA&s" alt="Kafacasino Logo" width="260" />
+  </a>
+
+</div>
+
+> **Kafacasino, kafacasino giriş, kafacasino güncel giriş, kafacasino telegram, sürekli yenilenen link.**
+
+---
+
+### 🚀 Neler Sunuyoruz?
+* **Özellik 1:** Kafacasino güncel giriş adresine doğrudan ulaşın.
+* **Özellik 2:** Kafacasino, kafacasino giriş, kafacasino giriş 2026 - Güncel Giriş ve Üyelik
+* **Özellik 3:** Güncel kampanyalar, topluluk veya özel içeriklerinizden söz edin.
+
+### 🔗 Bağlantılar & İletişim
+* 🌐 **Web Sitemiz:** [kafacep.com](https://www.kisa.link/kqMwR)
+* 💬 **Telegram / Topluluk:** [Kanala Katıl](https://www.kisa.link/kqMwR)
+* 🐦 **X (Twitter):** [@kafacasino](https://www.kisa.link/kqMwR)
