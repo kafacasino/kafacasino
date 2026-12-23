@@ -6,8 +6,6 @@
   <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIwqNlR8YoJZVMQgoD6bXDdRzvdSBksWTS0Vz2Ftl3Uw&s" alt="Enjoybet Banner" width="520" />
 </a>
 
-> **Güncel giriş, Sabit Link**
-
 </div>
 
 ---
